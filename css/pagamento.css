@@ -1,0 +1,168 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fffaf0;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.cabecalho {
+  background: firebrick;
+  color: yellow;
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cabecalho ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.cabecalho a {
+  color: yellow;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.pagamento-section h2 {
+  color: firebrick;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.pagamento-section p {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+form h3 {
+  color: firebrick;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.campo label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.campo input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.campo input:focus {
+  border-color: firebrick;
+  outline: none;
+}
+
+.linha {
+  display: flex;
+  gap: 10px;
+}
+
+.opcoes-pagamento {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 15px 0;
+}
+
+.btn-pagar {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: firebrick;
+  color: yellow;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-pagar:hover {
+  background: darkred;
+}
+
+/*  Estilo dos erros  */
+.erro {
+  color: red;
+  font-size: 0.85rem;
+  margin-top: 3px;
+  height: 15px;
+}
+
+input.invalido {
+  border-color: red;
+  background: #fff5f5;
+}
+
+/*  Animação de carregamento  */
+.animacao {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.loader {
+  border: 5px solid #eee;
+  border-top: 5px solid firebrick;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  margin: 0 auto 10px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.hidden {
+  display: none;
+}
+
+.mensagem-sucesso {
+  text-align: center;
+  margin-top: 25px;
+  color: green;
+  font-weight: bold;
+  font-size: 1.1rem;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+footer {
+  background: firebrick;
+  color: yellow;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}

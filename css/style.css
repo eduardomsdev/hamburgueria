@@ -1,0 +1,208 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: white;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Cabeçalho */
+.inicio{
+   text-align: center;
+}
+
+.cabecalho {
+  background: firebrick;
+  color: yellow;
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.cabecalho h1 {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.cabecalho nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.cabecalho nav a {
+  text-decoration: none;
+  color: yellow;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.cabecalho nav a:hover {
+  color: yellow;
+}
+
+/* Título das seções */
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin: 40px 0 20px;
+  color: firebrick;
+}
+
+/* Seção Sobre nós */
+.incio {
+  background:bisque;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.inicio .container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.inicio h2 {
+  font-size: 2rem;
+  color: firebrick;
+  margin-bottom: 20px;
+}
+
+.inicio p {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+/* Menu  */
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card h3, .card h2 {
+  margin: 10px 0;
+  color: firebrick;
+}
+
+.card p {
+  font-size: 0.9rem;
+  margin: 5px 0;
+}
+
+.card .price {
+  font-weight: bold;
+  color: green;
+  margin-top: 10px;
+}
+
+
+
+/* Rodapé */
+footer {
+  background: firebrick;
+  color: yellow;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* Botão Adicionar ao Carrinho */
+.btn-carrinho {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 15px;
+  background: firebrick;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn-carrinho:hover {
+  background: darkred;
+}
+
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+/* carrinho para pagamento */
+.carrinho {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: black(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+}
+
+.carrinho:target {
+  display: flex;
+}
+
+.carrinho-conteudo {
+  background: white;
+  color: black;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 300px;
+}
+
+.carrinho-conteudo a {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+}
+
+.btn-continuar {
+  background: firebrick;
+}
+
+.btn-continuar:hover {
+  background: darkred;
+}
+
+.btn-pagamento {
+  background: green;
+}
+
+.btn-pagamento:hover {
+  background: darkgreen;
+}
